@@ -1,0 +1,194 @@
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+}
+
+header {
+    margin: 44px 0 100px 76px;
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.link-header {
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.button-header {
+    background-color: #6FBF44;
+    border-radius: 8.5px;
+    width: 124px;
+    height: 51px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-size: 16px;
+    color: #FFFFFF;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 0 40px;
+}
+
+.logo-image {
+    width: 48%;
+    max-width: 568px;
+    height: auto;
+}
+
+section {
+    max-width: 500px;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.596154px;
+    color: #161A49;
+}
+
+h2 {
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.596154px;
+    color: #161A49;
+}
+
+p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    color: #848484;
+    width: 100%;
+    margin-top: 32px;
+    margin-bottom: 65px;
+}
+
+.Learn {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 1px;
+    color: #6FBF44;
+    cursor: pointer;
+}
+
+#learn {
+    margin-top: 30px;
+}
+
+/* TABLETS */
+
+@media screen and (max-width: 1024px) {
+
+    header {
+        margin: 35px 40px 70px;
+    }
+
+    main {
+        gap: 30px;
+        padding: 0 30px;
+    }
+
+    .logo-image {
+        width: 45%;
+    }
+
+    section {
+        max-width: 50%;
+    }
+
+    h1, h2 {
+        font-size: 45px;
+        line-height: 55px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 27px;
+    }
+}
+
+/* CELULARES */
+
+@media screen and (max-width: 900px) {
+
+    header {
+        margin: 25px 15px 50px;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .link-header {
+        font-size: 12px;
+        margin-right: 0;
+    }
+
+    .button-header {
+        width: 85px;
+        height: 38px;
+        font-size: 12px;
+    }
+
+    main {
+        flex-direction: column;
+        padding: 0 25px;
+        gap: 30px;
+    }
+
+    .logo-image {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        margin: 0;
+    }
+
+    section {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+
+    h1, h2 {
+        font-size: 38px;
+        line-height: 48px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 26px;
+        margin-top: 20px;
+        margin-bottom: 25px;
+    }
+
+    #learn {
+        margin-top: 20px;
+        margin-bottom: 35px;
+    }
+
+    .Learn {
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 330px) {
+    header {
+         display: flex;
+    }
+}
